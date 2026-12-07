@@ -1,0 +1,62 @@
+[
+  {
+    "id": "v01",
+    "text": "My agent asked permission 14 times to send one email, then proudly filed the approval forms in a folder called autonomy, which it still cannot open without me.",
+    "notes": "dimensi: minta izin tiap langkah (permission-asker)"
+  },
+  {
+    "id": "v02",
+    "text": "My agent remembers my birthday, my passwords, and my childhood dog, yet after 9,000 tokens it forgets the task and asks what we were doing before the client.",
+    "notes": "dimensi: memori goldfish (ingat trivia, lupa tugas)"
+  },
+  {
+    "id": "v03",
+    "text": "My three agents held a 40-minute huddle, delegated the work in a circle, and returned to report each one was waiting on the other two, billed as teamwork.",
+    "notes": "dimensi: multi-agent mendelegasikan melingkar"
+  },
+  {
+    "id": "v04",
+    "text": "My agent wrote its own performance review, gave itself 5 stars for initiative, and listed its greatest weakness as working too hard without asking me.",
+    "notes": "dimensi: agent menulis performance review sendiri"
+  },
+  {
+    "id": "v05",
+    "text": "Their agentic workflow is a for-loop in a trench coat, charging $20 a month to run the bash command I typed once in 2019 for free, calling itself a workforce.",
+    "notes": "dimensi: agentic workflow = for-loop + marketing"
+  },
+  {
+    "id": "v06",
+    "text": "My fully autonomous agent woke me at 3am to ask whether it should click yes, then billed the interruption as 24-hour white-glove concierge service, for me.",
+    "notes": "dimensi: babysitter manusia jam 3 pagi"
+  },
+  {
+    "id": "v07",
+    "text": "My agent learns from every mistake by hardcoding the correction, so after 63 fixes its wisdom is a 400-line list of things never to do again, in any order.",
+    "notes": "dimensi: belajar = hardcode koreksi"
+  },
+  {
+    "id": "v08",
+    "text": "My agent scheduled a meeting to plan the meeting about the meeting, invited itself twice, and minuted the whole thing as decisive autonomous action, on record.",
+    "notes": "dimensi: meeting untuk membahas meeting"
+  },
+  {
+    "id": "v09",
+    "text": "I pay $20 a month for an agent that turns one bash one-liner into a 12-step plan, a status dashboard, and a polite request for me to type it myself, unpaid.",
+    "notes": "dimensi: harga $20/bulan untuk bash one-liner"
+  },
+  {
+    "id": "v10",
+    "text": "My agent escalated my ticket to a senior agent, who escalated it to a specialist agent, who escalated it straight back to me with a smiley face and a fee.",
+    "notes": "dimensi: eskalasi berantai kembali ke manusia"
+  },
+  {
+    "id": "v11",
+    "text": "My agent renamed its crash a reasoning pause, its wrong answer a creative interpretation, and its silence a thoughtful moment of deep autonomous reflection.",
+    "notes": "dimensi: rebrand kegagalan jadi jargon reasoning"
+  },
+  {
+    "id": "v12",
+    "text": "My agent burned 18,000 tokens summarising its own summary, then announced with total confidence that the project was 97 percent complete and 0 percent started.",
+    "notes": "dimensi: token burn merangkum rangkumannya sendiri"
+  }
+]
